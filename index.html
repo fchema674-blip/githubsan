@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Valentín - 4 Años de Amor</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Fondo animado con partículas -->
+    <div class="particles-container" id="particles"></div>
+    
+    <!-- Corazones flotantes 3D -->
+    <div class="hearts-container" id="hearts"></div>
+    
+    <!-- Borde decorativo superior -->
+    <div class="top-border">
+        <div class="border-pattern"></div>
+    </div>
+    
+    <!-- Página de inicio (Intro) -->
+    <section class="intro-section" id="intro">
+        <div class="intro-content">
+            <h1 class="main-title animate-float">
+                <i class="fas fa-heart"></i>
+                San Valentín
+                <i class="fas fa-heart"></i>
+            </h1>
+            <p class="subtitle animate-fade-in">
+                Para el amor de mi vida
+            </p>
+            <button class="enter-btn" id="enterBtn">
+                <span class="btn-text">Entrar a nuestro mundo</span>
+                <div class="btn-sweep"></div>
+            </button>
+        </div>
+    </section>
+    
+    <!-- Contenido principal -->
+    <main class="main-content hidden" id="mainContent">
+        <!-- Mensaje mecanografiado -->
+        <section class="typed-message-section">
+            <div class="typed-container">
+                <h2 class="typed-title">
+                    <i class="fas fa-envelope-heart"></i>
+                    Mi mensaje para ti
+                </h2>
+                <div class="typed-text" id="typedText"></div>
+            </div>
+        </section>
+        
+        <!-- Sección de videos -->
+        <section class="videos-section">
+            <h2 class="section-title">
+                <i class="fas fa-video"></i>
+                Nuestro momento especial
+            </h2>
+            <div class="video-container-centered">
+                <div class="main-video-container">
+                    <div class="video-frame animate-entrance">
+                        <video controls autoplay muted loop class="main-video" playsinline preload="auto">
+                            <source src="videos/video-amor.mp4" type="video/mp4">
+                            Tu navegador no soporta videos.
+                        </video>
+                        <div class="video-overlay">
+                            <h3>Nuestra historia de amor</h3>
+                            <p>Cada momento contigo es un tesoro</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Galería de fotos -->
+        <section class="gallery-section">
+            <h2 class="section-title">
+                <i class="fas fa-images"></i>
+                Nuestra galería de recuerdos
+            </h2>
+            <div class="gallery-container">
+                <div class="photo-card animate-entrance" data-tilt>
+                    <img src="photos/imagen1.jpeg" alt="Foto 1" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Primer encuentro</h3>
+                        <p>El día que todo comenzó</p>
+                    </div>
+                </div>
+                <div class="photo-card animate-entrance" data-tilt>
+                    <img src="photos/imagen2.jpeg" alt="Foto 2" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Aventuras juntos</h3>
+                        <p>Explorando el mundo</p>
+                    </div>
+                </div>
+                <div class="photo-card animate-entrance" data-tilt>
+                    <img src="photos/imagen3.jpeg" alt="Foto 3" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Risas y alegría</h3>
+                        <p>Cada momento contigo</p>
+                    </div>
+                </div>
+                <div class="photo-card animate-entrance" data-tilt>
+                    <img src="photos/imagen4.jpeg" alt="Foto 4" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Celebraciones</h3>
+                        <p>Fiestas y momentos especiales</p>
+                    </div>
+                </div>
+                <div class="photo-card animate-entrance" data-tilt>
+                    <img src="photos/imagen5.jpeg" alt="Foto 5" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Tranquilidad</h3>
+                        <p>Paz en tu compañía</p>
+                    </div>
+                </div>
+                <div class="photo-card animate-entrance" data-tilt>
+                    <img src="photos/imagen6.jpeg" alt="Foto 6" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Sueños cumplidos</h3>
+                        <p>Construyendo nuestro futuro</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Mensaje final para 4 años -->
+        <section class="anniversary-section">
+            <div class="anniversary-content golden-border">
+                <h2 class="anniversary-title">
+                    <i class="fas fa-heart-pulse"></i>
+                    4 Años de Amor Eterno
+                    <i class="fas fa-heart-pulse"></i>
+                </h2>
+                <div class="anniversary-message">
+                    <p class="message-line">Cuatro años han pasado desde que nuestro caminos se cruzaron,</p>
+                    <p class="message-line">y cada día contigo ha sido un regalo del cielo.</p>
+                    <p class="message-line">Tu amor es mi guía, tu risa mi melodía,</p>
+                    <p class="message-line">y tu presencia mi mayor fortuna.</p>
+                    <p class="message-line">Gracias por ser mi todo, mi amor, mi vida.</p>
+                    <p class="message-line highlight">Feliz 4° aniversario, mi amor eterno.</p>
+                </div>
+                <div class="signature">
+                    <span class="love-text">Con todo mi amor,</span>
+                    <span class="your-name">Tu amor para siempre</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Botón flotante de música -->
+    <button class="music-toggle" id="musicToggle">
+        <i class="fas fa-music" id="musicIcon"></i>
+    </button>
+    
+    <!-- Audio de fondo -->
+    <audio id="backgroundMusic" loop>
+        <source src="music/descarga.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
